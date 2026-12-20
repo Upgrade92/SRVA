@@ -1,0 +1,25 @@
+.hist{display:grid;grid-template-columns:minmax(0,1fr);gap:1.4rem;font-variant-numeric:tabular-nums}
+.hist .card,.hist-controls label,.hist-summary>*{min-width:0}
+.hist-controls,.hist-compare{display:grid;grid-template-columns:1.3fr 1.15fr 1fr .75fr;align-items:end;gap:1rem;margin:1.35rem 0}
+.hist-controls label{display:grid;gap:.45rem;color:var(--muted);font-size:.875rem}
+.hist-controls select{width:100%;min-width:0;font:inherit;color:var(--ink);background:var(--bg);padding:.75rem .45rem;border:1px solid var(--line);border-radius:.5rem}
+.hist-summary{display:grid;grid-template-columns:minmax(12rem,1fr) 2fr;gap:1rem;align-items:center;padding:clamp(1rem,3vw,2rem);background:var(--bg);border-radius:.8rem;border-left:3px solid var(--teal)}
+.hist-change{display:block;color:var(--teal);font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.35;margin:.35rem 0}
+.hist-summary small,.hist-stage small{display:block;color:var(--muted);font-size:.9rem;line-height:1.55}
+.hist .hist-formula{color:var(--gold);margin:.55rem 0}
+.hist-compare{grid-template-columns:repeat(4,1fr);font-size:.87rem;color:var(--muted)}
+.hist-compare b{display:block;color:var(--ink);font-size:1.15rem;margin-top:.25rem}
+.hist .scroll{overflow-x:auto}
+.hist table{width:100%;white-space:nowrap}
+.hist th,.hist td{text-align:right}
+.hist th:first-child{text-align:left}
+.hist-code{font-family:monospace;color:var(--gold);margin-right:.5rem}
+.hist-pct{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.hist details{margin-top:1.25rem}
+.hist summary{cursor:pointer;color:var(--teal)}
+.hist-stage{display:grid;grid-template-columns:auto 1fr;gap:1.2rem;padding:1.3rem 0;border-top:1px solid var(--line)}
+.hist-stage h3{margin:0}
+.hist-stage p{margin:.5rem 0}
+.hist-version{color:var(--gold);font-weight:700;letter-spacing:.04em}
+@media(max-width:980px){.hist-controls,.hist-compare{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.hist-controls,.hist-summary{grid-template-columns:minmax(0,1fr)}.hist-stage{gap:.65rem}.hist-stage p,.hist-stage small{overflow-wrap:anywhere}.hist .row{flex-wrap:wrap}}
